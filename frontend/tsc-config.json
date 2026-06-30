@@ -1,0 +1,74 @@
+﻿{
+    "compilerOptions": {
+        "target": "es2020",
+        "useDefineForClassFields": true,
+        "lib": [
+            "es2020",
+            "dom",
+            "dom.iterable"
+        ],
+        "module": "esnext",
+        "skipLibCheck": true,
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "src/*"
+            ]
+        },
+        "allowSyntheticDefaultImports": true,
+        "resolvePackageJsonExports": true,
+        "resolvePackageJsonImports": true,
+        "preserveConstEnums": true,
+        "noImplicitAny": true,
+        "noImplicitThis": true,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": true,
+        "strictBuiltinIteratorReturn": true,
+        "alwaysStrict": true,
+        "useUnknownInCatchVariables": true
+    },
+    "references": [
+        {
+            "path": "./tsconfig.node.json"
+        }
+    ],
+    "files": [
+        "./src/App.tsx",
+        "./src/main.tsx",
+        "./src/components/Layout.tsx",
+        "./src/components/events/EventCard.tsx",
+        "./src/components/events/Modal.tsx",
+        "./src/components/events/StatsCard.tsx",
+        "./src/lib/api.ts",
+        "./src/pages/Chat.tsx",
+        "./src/pages/Dashboard.tsx",
+        "./src/pages/Events.tsx",
+        "./src/pages/Finance.tsx",
+        "./src/pages/Honeymoon.tsx",
+        "./src/pages/Landing.tsx",
+        "./src/pages/Login.tsx",
+        "./src/pages/MatchProfile.tsx",
+        "./src/pages/Matches.tsx",
+        "./src/pages/Planner.tsx",
+        "./src/pages/Profile.tsx",
+        "./src/pages/RecoverPassword.tsx",
+        "./src/pages/Register.tsx",
+        "./src/pages/Vendors.tsx",
+        "./src/store/authStore.ts"
+    ],
+    "include": [
+        "src"
+    ]
+}
